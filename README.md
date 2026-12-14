@@ -1,2 +1,2 @@
-# rabibox-vedio
-My GitHub Profile &amp; AI Video Generator Links
+### 🎬 Automatic AI Video Generator
+[InVideo AI - টপিক দিলেই অটোমেটিক ভিডিও তৈরি করুন](https://invideoai.ai/)
